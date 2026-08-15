@@ -125,17 +125,16 @@ The compiled, production-ready static assets will be output in the `dist/` direc
 
 ---
 
-## Screenshots Section
-*(Placeholders below)*
+## Screenshots
 
-### Landing/Home Page
-![Landing Page Screenshot Placeholder](https://via.placeholder.com/800x450?text=Landing+Page+Screenshot)
+### Landing Page
+![Landing Page](screenshots/landing-page1.png)(screenshots/landing-page2.png)
 
-### Portfolio Dashboard / Builder
-![Dashboard Screenshot Placeholder](https://via.placeholder.com/800x450?text=Dashboard+Builder+Screenshot)
+### Portfolio Builder
+![Portfolio Builder](screenshots/portfolio-builder.png)
 
-### Live Portfolio Preview (Dark Mode)
-![Preview Dark Mode Screenshot Placeholder](https://via.placeholder.com/800x450?text=Portfolio+Preview+Dark+Mode)
+### Portfolio Preview
+![Portfolio Preview](screenshots/portfolio-preview.png)
 
 ---
 
